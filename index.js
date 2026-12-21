@@ -5,7 +5,7 @@ const app = express();
 const PORT = process.env.PORT || 3000;
 
 const APP_ID = process.env.APP_ID || 'e948d2bdc9684fe9aed18b9cfc39b10c';
-const APP_CERTIFICATE = process.env.APP_CERTIFICATE || 'APNA_PRIMARY_CERTIFICATE_YAHAN_DALEIN';
+const APP_CERTIFICATE = process.env.APP_CERTIFICATE || '904423894ed04e9a97877bbc3ab8a142';
 
 app.get('/', (req, res) => {
   res.send('Agora Token Server is Running!');
