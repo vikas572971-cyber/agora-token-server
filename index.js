@@ -16,7 +16,7 @@ app.get('/rtc/:channelName/:role/:uid', (req, res) => {
   const uid = parseInt(req.params.uid, 10) || 0;
   const role = req.params.role === 'teacher' ? RtcRole.PUBLISHER : RtcRole.SUBSCRIBER;
 
-  const expirationTimeInSeconds = 3600; // 1 ghante ka fresh token har baar
+  const expirationTimeInSeconds = 3600;
   const currentTimestamp = Math.floor(Date.now() / 1000);
   const privilegeExpiredTs = currentTimestamp + expirationTimeInSeconds;
 
