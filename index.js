@@ -4,9 +4,9 @@ const { RtcTokenBuilder, RtcRole } = require('agora-access-token');
 const app = express();
 const PORT = process.env.PORT || 3000;
 
-// Direct hardcoded App ID aur Certificate (taaki purane Render Environment Variables conflict na karein)
-const APP_ID = 'e948d2bdc9684fe9aed18b9cfc39b10c';
-const APP_CERTIFICATE = '904423894ed04e9a97877bbc3ab8a142';
+// HimachalGK_Live project ka exact App ID aur Certificate
+const APP_ID = '7304dc4f6cb242a68d49891bd6adb908';
+const APP_CERTIFICATE = '4af749a8abda47e0b0dc7ad1cb8ab02f';
 
 app.get('/', (req, res) => {
   res.send('Agora Token Server is Running!');
